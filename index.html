@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - BTS SIO SISR</title>
+    <style>
+        /* Styles de base */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: #fff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-bottom: 2px solid #2a5298;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Projets */
+        .project {
+            background: #f8f9fa;
+            border-left: 5px solid #2a5298;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .tags {
+            margin: 10px 0;
+        }
+
+        .tag {
+            background: #e2e8f0;
+            color: #4a5568;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        /* Compétences */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category h3 {
+            color: #2a5298;
+            font-size: 1.1em;
+        }
+
+        .skill-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-category li {
+            padding: 5px 0;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .skill-category li::before {
+            content: "•";
+            color: #2a5298;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #718096;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Ton Prénom] [Ton Nom]</h1>
+        <p>Étudiant en BTS SIO — Option SISR</p>
+    </header>
+
+    <div class="container">
+
+        <section id="a-propos">
+            <h2>À propos de moi</h2>
+            <p>
+                Actuellement étudiant en <strong>BTS SIO (Services Informatiques aux Organisations) option SISR</strong> (Solutions d'Infrastructure, Systèmes et Réseaux), je me passionne pour le déploiement d'architectures réseaux, l'administration des systèmes et les problématiques liées à la cybersécurité. Curieux et rigoureux, je développe mes compétences à travers mes cours, mes projets académiques et ma pratique personnelle.
+            </p>
+        </section>
+
+        <section id="projets">
+            <h2>Mes Réalisations & Projets</h2>
+
+            <div class="project">
+                <h3>Simulation et Maquettage Réseau</h3>
+                <div class="tags">
+                    <span class="tag">Cisco Packet Tracer</span>
+                    <span class="tag">Réseau / Infrastructure</span>
+                </div>
+                <p>Conception et configuration d'architectures réseaux d'entreprises simulées.</p>
+                <ul>
+                    <li>Découpage de réseaux en sous-réseaux (VLSM / IPv4).</li>
+                    <li>Configuration de routeurs et switches Cisco (VLANs, Routage statique et dynamique).</li>
+                    <li>Mise en place de la sécurité de base (ACLs, accès SSH sécurisé).</li>
+                </ul>
+            </div>
+
+            <div class="project">
+                <h3>Création d'un Site Web Vitrine</h3>
+                <div class="tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">Web</span>
+                </div>
+                <p>Développement de A à Z d'un site web statique, structuré de manière sémantique et adaptatif (Responsive Design).</p>
+                <ul>
+                    <li>Gestion de l'arborescence et intégration des fichiers.</li>
+                    <li>Mise en page moderne en CSS.</li>
+                    <li>Utilisation de Git pour le suivi de version.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences Techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Réseaux & Sécurité</h3>
+                    <ul>
+                        <li>Configuration Cisco (IOS)</li>
+                        <li>Adressage IPv4 / IPv6</li>
+                        <li>Services : DHCP, DNS</li>
+                        <li>Maquettage (Packet Tracer)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Systèmes</h3>
+                    <ul>
+                        <li>Windows / Windows Server</li>
+                        <li>Linux (Bases)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Développement & Outils</h3>
+                    <ul>
+                        <li>HTML5 / CSS3</li>
+                        <li>Git / GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="veille">
+            <h2>Veille Technologique</h2>
+            <p>
+                Dans le cadre de mon BTS, je réalise une veille technologique active sur le thème de la <strong>Cybersécurité</strong> et des <strong>évolutions des infrastructures Cloud</strong>. J'utilise des outils comme Flux RSS, Feedly et des sites spécialisés (ANSSI, Le Journal du Net) pour suivre les menaces actuelles et les nouvelles solutions de sécurisation.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 [Ton Prénom] [Ton Nom] - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
